@@ -1,0 +1,47 @@
+[
+  {
+    "path": "/usuarios",
+    "method": "post",
+    "secure": false
+  },
+  {
+    "path": "/usuarios",
+    "method": "get",
+    "secure": true
+  },
+  {
+    "path": "/usuarios/{id}",
+    "method": "get",
+    "secure": true
+  },
+  {
+    "path": "/usuarios/{id}",
+    "method": "put",
+    "secure": true
+  },
+  {
+    "path": "/usuarios/{id}",
+    "method": "delete",
+    "secure": true
+  },
+  {
+    "path": "/login",
+    "method": "post",
+    "secure": false
+  },
+  {
+    "path": "/cotacoes",
+    "method": "get",
+    "secure": false
+  },
+  {
+    "path": "/cotacoes",
+    "method": "post",
+    "secure": false
+  },
+  {
+    "path": "/cotacoes/historico",
+    "method": "get",
+    "secure": false
+  }
+]

@@ -6,6 +6,9 @@ const router = require('../scr/routes/routes');
 
 app.use(cors());
 app.use(express.json());
+// WEBIII_PROJETO_FINAL
+require('./config/projetoFinal').install(app);
+
 app.use(router);
 
 app.listen(PORT, () => {

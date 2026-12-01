@@ -1,2 +1,7 @@
-node_modules
+
+
+# WEBIII_PROJETO_FINAL
+node_modules/
 .env
+.env.*
+!.env.example

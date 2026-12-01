@@ -22,9 +22,15 @@ Usuario.init({
         type: DataTypes.STRING,
         allowNull: false,
     },
+    googleId: { type: DataTypes.STRING(255), allowNull: true, unique: true },
     foto: {
         type: DataTypes.TEXT('long'),
         allowNull: true,
+    },
+    perfil: {
+        type: DataTypes.STRING,
+        allowNull: false,
+        defaultValue: 'usuario',
     },
 }, {
     sequelize,
@@ -34,6 +40,11 @@ Usuario.init({
     defaultScope: {
         attributes: { exclude: ['senha'] },
     },
+    scopes:{
+        comSenha:{
+            attributes: { include: ['senha'] }
+        }
+    }
 });
 
 module.exports = Usuario;
